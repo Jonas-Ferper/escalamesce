@@ -1,0 +1,1069 @@
+{
+  "ministros": [
+    {
+      "id": "m1",
+      "nomeExibicao": "Albertina",
+      "nomeCompleto": "Albertina Maria de Sousa Filha",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793548785208-foto_16.png",
+      "ativo": true
+    },
+    {
+      "id": "m2",
+      "nomeExibicao": "Alexsandra",
+      "nomeCompleto": "Maria Alexsandra Leal Almondes",
+      "comunidade": "Lagoa Grande",
+      "foto": "cadastro:1793563052384-retrato-feminino-em-uniforme-mesce-(2).png",
+      "ativo": true
+    },
+    {
+      "id": "m3",
+      "nomeExibicao": "Alice Moura",
+      "nomeCompleto": "Alice Maria de Moura Santos",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793548823130-foto_51.png",
+      "ativo": true
+    },
+    {
+      "id": "m4",
+      "nomeExibicao": "Alice Rocha",
+      "nomeCompleto": "Alice Eulália Rocha Costa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793548759676-foto_42.png",
+      "ativo": true
+    },
+    {
+      "id": "m5",
+      "nomeExibicao": "Alzeni",
+      "nomeCompleto": "Maria Alzeni Nobre de Sousa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563063448-retrato-feminino-em-uniforme-mesce-(1).png",
+      "ativo": true
+    },
+    {
+      "id": "m6",
+      "nomeExibicao": "Carol",
+      "nomeCompleto": "Ana Carolina de Oliveira Carvalho",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793548869713-foto_33.png",
+      "ativo": true
+    },
+    {
+      "id": "m7",
+      "nomeExibicao": "Anaíde",
+      "nomeCompleto": "Anaíde Maria Luz Carvalho",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793549254810-foto_03.png",
+      "ativo": true
+    },
+    {
+      "id": "m8",
+      "nomeExibicao": "Ana Joaquina",
+      "nomeCompleto": "Ana Joaquina de Oliveira",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793548931492-foto_36.png",
+      "ativo": true
+    },
+    {
+      "id": "m9",
+      "nomeExibicao": "Ana Lúcia",
+      "nomeCompleto": "Ana Lúcia de Melo",
+      "comunidade": "Pantanal",
+      "foto": "cadastro:1793549193985-foto_07.png",
+      "ativo": true
+    },
+    {
+      "id": "m10",
+      "nomeExibicao": "Auristela",
+      "nomeCompleto": "Auristela de Sousa Araújo",
+      "comunidade": "Condurú",
+      "foto": "cadastro:1793555603996-auristela-(1).png",
+      "ativo": true
+    },
+    {
+      "id": "m11",
+      "nomeExibicao": "Bernadete",
+      "nomeCompleto": "Maria Bernadete de Carvalho",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556442958-foto_49.png",
+      "ativo": true
+    },
+    {
+      "id": "m12",
+      "nomeExibicao": "Bruna",
+      "nomeCompleto": "Bruna de Sousa Barros",
+      "comunidade": "Cipaúba",
+      "foto": "cadastro:1793549339083-foto_01.png",
+      "ativo": true
+    },
+    {
+      "id": "m13",
+      "nomeExibicao": "Celsa",
+      "nomeCompleto": "Celsa Jayce Teotônio",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552164728-foto-g13.png",
+      "ativo": true
+    },
+    {
+      "id": "m14",
+      "nomeExibicao": "Cléria",
+      "nomeCompleto": "Cléria Arrais de Moraes Monte",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793552170848-foto-g12.png",
+      "ativo": true
+    },
+    {
+      "id": "m15",
+      "nomeExibicao": "Cruzinha",
+      "nomeCompleto": "Maria da Cruz de Sousa Silva",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793556525976-foto_04.png",
+      "ativo": true
+    },
+    {
+      "id": "m16",
+      "nomeExibicao": "Dalvina",
+      "nomeCompleto": "Dalvina Gomes de Sousa",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793549356580-foto_56.png",
+      "ativo": true
+    },
+    {
+      "id": "m17",
+      "nomeExibicao": "Delaíde",
+      "nomeCompleto": "Delaíde Maria da Conceição",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793552288531-foto_35.png",
+      "ativo": true
+    },
+    {
+      "id": "m18",
+      "nomeExibicao": "Diuva",
+      "nomeCompleto": "Diuva Santos de Araújo Silva",
+      "comunidade": "Riacho Vermelho",
+      "foto": "cadastro:1793552321747-foto_18.png",
+      "ativo": true
+    },
+    {
+      "id": "m19",
+      "nomeExibicao": "Doralice",
+      "nomeCompleto": "Doralice Leonília da Cunha Fernandes",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793552352900-foto_17.png",
+      "ativo": true
+    },
+    {
+      "id": "m20",
+      "nomeExibicao": "Edilane",
+      "nomeCompleto": "Edilane Sousa Moura Pereira",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793746188255-retrato-feminino-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m21",
+      "nomeExibicao": "Edite",
+      "nomeCompleto": "Edite Francisca de Almondes",
+      "comunidade": "Malhada Grande",
+      "foto": "cadastro:1793552411549-foto_37.png",
+      "ativo": true
+    },
+    {
+      "id": "m22",
+      "nomeExibicao": "Edna",
+      "nomeCompleto": "Edna dos Santos Sousa",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552426862-foto_20.png",
+      "ativo": true
+    },
+    {
+      "id": "m23",
+      "nomeExibicao": "Eliana Luz",
+      "nomeCompleto": "Eliana de Sousa Luz",
+      "comunidade": "Ponta d’Água",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m24",
+      "nomeExibicao": "Eliana",
+      "nomeCompleto": "Maria Eliana Costa Luz",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793563082168-retrato-feminino-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m25",
+      "nomeExibicao": "Eliane",
+      "nomeCompleto": "Eliane Santana Oliveira",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793562964542-retrato-feminino-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m26",
+      "nomeExibicao": "Erizete",
+      "nomeCompleto": "Erizete Lima Pereira",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793555944219-foto_50.png",
+      "ativo": true
+    },
+    {
+      "id": "m27",
+      "nomeExibicao": "Francinete",
+      "nomeCompleto": "Francinete Alves Ferreira",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793550743874-foto_23.png",
+      "ativo": true
+    },
+    {
+      "id": "m28",
+      "nomeExibicao": "Francisca Adelina",
+      "nomeCompleto": "Francisca Adelina Santos",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793746125100-mulher-com-uniforme-mesce-em-fundo-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m29",
+      "nomeExibicao": "Francisca Angelita",
+      "nomeCompleto": "Francisca Angelita da Costa Oliveira",
+      "comunidade": "Morro da AABB",
+      "foto": "cadastro:1793552490911-foto_27.png",
+      "ativo": true
+    },
+    {
+      "id": "m30",
+      "nomeExibicao": "Francisca Chagas",
+      "nomeCompleto": "Francisca das Chagas Araújo Moura",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552706931-foto_11.png",
+      "ativo": true
+    },
+    {
+      "id": "m31",
+      "nomeExibicao": "Francisca Maria",
+      "nomeCompleto": "Francisca Maria de Sousa Silva",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552730931-foto_39.png",
+      "ativo": true
+    },
+    {
+      "id": "m32",
+      "nomeExibicao": "Francisca Matias",
+      "nomeCompleto": "Francisca Matias dos Santos",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793559120547-retrato-feminino-com-uniforme-mesce-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m33",
+      "nomeExibicao": "Francisleide",
+      "nomeCompleto": "Francisleide Guimarães da Silva",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793716328189-retrato-feminino-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m34",
+      "nomeExibicao": "Gabriela",
+      "nomeCompleto": "Maria Gabriela Almondes Rodrigues",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556635978-foto_12.png",
+      "ativo": true
+    },
+    {
+      "id": "m35",
+      "nomeExibicao": "Gabriely",
+      "nomeCompleto": "Gabriely de Moura Rocha",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793552750308-foto_19.png",
+      "ativo": true
+    },
+    {
+      "id": "m36",
+      "nomeExibicao": "Glécia",
+      "nomeCompleto": "Glécia Maria de Oliveira",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793552789157-foto_10.png",
+      "ativo": true
+    },
+    {
+      "id": "m37",
+      "nomeExibicao": "Hortência",
+      "nomeCompleto": "Hortência de Moura Costa",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793555870650-foto_54.png",
+      "ativo": true
+    },
+    {
+      "id": "m38",
+      "nomeExibicao": "Iraci",
+      "nomeCompleto": "Iraci Maria de Macêdo",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793555883578-foto_21.png",
+      "ativo": true
+    },
+    {
+      "id": "m39",
+      "nomeExibicao": "Islane",
+      "nomeCompleto": "Maria Islane de Moura Silva",
+      "comunidade": "Lagoa Grande",
+      "foto": "cadastro:1793751811403-retrato-feminino-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m40",
+      "nomeExibicao": "Ivanete",
+      "nomeCompleto": "Ivanete Rosa Leal",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793555996941-foto_29.png",
+      "ativo": true
+    },
+    {
+      "id": "m41",
+      "nomeExibicao": "Jhonathas",
+      "nomeCompleto": "Jhonathas Modesto Marques Oliveira",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556008973-foto_62.png",
+      "ativo": true
+    },
+    {
+      "id": "m42",
+      "nomeExibicao": "Jocilene",
+      "nomeCompleto": "Jocilene Francisca da Silva",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793559138262-retrato-fiel-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m43",
+      "nomeExibicao": "Jonas",
+      "nomeCompleto": "Jonas Fernandes Pereira",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556022741-foto_64.png",
+      "ativo": true
+    },
+    {
+      "id": "m44",
+      "nomeExibicao": "José Airton",
+      "nomeCompleto": "José Airton da Rocha Júnior",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563002854-retrato-isolado-com-uniforme-branco.png",
+      "ativo": true
+    },
+    {
+      "id": "m45",
+      "nomeExibicao": "Joseane",
+      "nomeCompleto": "Joseane da Silva Costa",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793559152243-retrato-em-uniforme-mesce,-fundo-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m46",
+      "nomeExibicao": "Joselita",
+      "nomeCompleto": "Joselita Francisca de Almondes",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793563013831-joselita-no-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m47",
+      "nomeExibicao": "Kassiana",
+      "nomeCompleto": "Kassiana de Fátima Meneses de Aquino Luz",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556115270-foto_47.png",
+      "ativo": true
+    },
+    {
+      "id": "m48",
+      "nomeExibicao": "Kelma",
+      "nomeCompleto": "Kelma Maria Rocha Costa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556138383-foto_15.png",
+      "ativo": true
+    },
+    {
+      "id": "m49",
+      "nomeExibicao": "Lairson",
+      "nomeCompleto": "Lairson Florêncio do Nascimento",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793563022959-homem-com-paletã³-branco-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m50",
+      "nomeExibicao": "Lany",
+      "nomeCompleto": "Wenderlany Maria Vieira de Sousa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793557256168-foto_30.png",
+      "ativo": true
+    },
+    {
+      "id": "m51",
+      "nomeExibicao": "Lucélia",
+      "nomeCompleto": "Lucélia de Moura Rocha Barbosa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556156104-foto_31.png",
+      "ativo": true
+    },
+    {
+      "id": "m52",
+      "nomeExibicao": "Lucianny",
+      "nomeCompleto": "Maria Lucianny Lima Barbosa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793746212093-mulher-sorridente-em-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m53",
+      "nomeExibicao": "Lucinalva",
+      "nomeCompleto": "Lucinalva Gomes Barbosa",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556228877-foto_45.png",
+      "ativo": true
+    },
+    {
+      "id": "m54",
+      "nomeExibicao": "Luísa",
+      "nomeCompleto": "Luísa de Sousa Teixeira",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793556260106-foto_40.png",
+      "ativo": true
+    },
+    {
+      "id": "m55",
+      "nomeExibicao": "Luiz",
+      "nomeCompleto": "Luiz Nogueira Sobrinho",
+      "comunidade": "Parque de Exposição",
+      "foto": "cadastro:1793751826412-retrato-com-paletã³-masculino-de-ombros-largos.png",
+      "ativo": true
+    },
+    {
+      "id": "m56",
+      "nomeExibicao": "Magda",
+      "nomeCompleto": "Magdala Holanda Lima Moreira",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793563031943-magda-em-blazer-branco-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m57",
+      "nomeExibicao": "Marciano",
+      "nomeCompleto": "Marciano de Sousa Oliveira",
+      "comunidade": "Morro da AABB",
+      "foto": "cadastro:1793563039255-paletã³-branco-com-retrato-recortado.png",
+      "ativo": true
+    },
+    {
+      "id": "m58",
+      "nomeExibicao": "Marcos Mateus",
+      "nomeCompleto": "Marcos Mateus Noronha Rocha",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793715222002-retrato-masculino-com-paletã³-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m59",
+      "nomeExibicao": "Maria Antônia",
+      "nomeCompleto": "Maria Antônia Costa Luz",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793563068840-maria-antonia-com-blazer-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m60",
+      "nomeExibicao": "Maria Betânia",
+      "nomeCompleto": "Maria Betânia de Alencar Rodrigues",
+      "comunidade": "Jardim Natal",
+      "foto": "cadastro:1793556470647-foto_46.png",
+      "ativo": true
+    },
+    {
+      "id": "m61",
+      "nomeExibicao": "Maria Conceição",
+      "nomeCompleto": "Maria da Conceição Filha Almondes",
+      "comunidade": "Paraibinha",
+      "foto": "cadastro:1793556509791-foto_53.png",
+      "ativo": true
+    },
+    {
+      "id": "m62",
+      "nomeExibicao": "Maria Fátima",
+      "nomeCompleto": "Maria Fátima do Nascimento",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556621298-foto_48.png",
+      "ativo": true
+    },
+    {
+      "id": "m63",
+      "nomeExibicao": "Maria Joaquina",
+      "nomeCompleto": "Maria Joaquina de Holanda Sousa",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793563108169-retrato-feminino-com-blazer-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m64",
+      "nomeExibicao": "Maria José",
+      "nomeCompleto": "Maria José de Melo",
+      "comunidade": "Pantanal",
+      "foto": "cadastro:1793556647842-foto_06.png",
+      "ativo": true
+    },
+    {
+      "id": "m65",
+      "nomeExibicao": "Maria Lêda",
+      "nomeCompleto": "Maria Lêda de Arruda",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556660339-foto_14.png",
+      "ativo": true
+    },
+    {
+      "id": "m66",
+      "nomeExibicao": "Maria Leni",
+      "nomeCompleto": "Maria Leni Luz de Sousa Araújo",
+      "comunidade": "Valparaíso",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m67",
+      "nomeExibicao": "Maria Luzia",
+      "nomeCompleto": "Maria Luzia Almondes",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793556688619-foto_24.png",
+      "ativo": true
+    },
+    {
+      "id": "m68",
+      "nomeExibicao": "Maria Odete",
+      "nomeCompleto": "Maria Odete de Sousa Luz",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556818662-foto_09.png",
+      "ativo": true
+    },
+    {
+      "id": "m69",
+      "nomeExibicao": "Maria Silva",
+      "nomeCompleto": "Maria Silva Martins",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556823910-foto_02.png",
+      "ativo": true
+    },
+    {
+      "id": "m70",
+      "nomeExibicao": "Marinalda",
+      "nomeCompleto": "Marinalda de Moura Sousa",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793556833865-foto_13.png",
+      "ativo": true
+    },
+    {
+      "id": "m71",
+      "nomeExibicao": "Marlene",
+      "nomeCompleto": "Marlene Feitosa de Moura Santos",
+      "comunidade": "DNER",
+      "foto": "cadastro:1793556853119-foto_22.png",
+      "ativo": true
+    },
+    {
+      "id": "m72",
+      "nomeExibicao": "Mykael",
+      "nomeCompleto": "Mykael Moura Menezes",
+      "comunidade": "Lagoa Grande",
+      "foto": "cadastro:1793751793442-retrato-encaixado-no-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m73",
+      "nomeExibicao": "Natanael",
+      "nomeCompleto": "Natanael José da Silva",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556868071-foto_58.png",
+      "ativo": true
+    },
+    {
+      "id": "m74",
+      "nomeExibicao": "Neusinha",
+      "nomeCompleto": "Maria Neusa de Macêdo Moura (Neusinha)",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556702891-foto_08.png",
+      "ativo": true
+    },
+    {
+      "id": "m75",
+      "nomeExibicao": "Nina",
+      "nomeCompleto": "Maria Ninaláide Nascimento (Nina)",
+      "comunidade": "Pedrinhas",
+      "foto": "cadastro:1793556797334-foto_05.png",
+      "ativo": true
+    },
+    {
+      "id": "m76",
+      "nomeExibicao": "Paulo",
+      "nomeCompleto": "Paulo Borges Leal",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556876815-foto_59.png",
+      "ativo": true
+    },
+    {
+      "id": "m77",
+      "nomeExibicao": "Rita de Cássia",
+      "nomeCompleto": "Rita de Cássia Sousa Luz",
+      "comunidade": "Ponta d’Água",
+      "foto": "cadastro:1793556921128-foto_25.png",
+      "ativo": true
+    },
+    {
+      "id": "m78",
+      "nomeExibicao": "Roberto",
+      "nomeCompleto": "Roberto Andrade da Silva",
+      "comunidade": "Catavento",
+      "foto": "cadastro:1793556930385-foto_57.png",
+      "ativo": true
+    },
+    {
+      "id": "m79",
+      "nomeExibicao": "Rodrigo",
+      "nomeCompleto": "Rodrigo da Silva Matos",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793556938001-foto_63.png",
+      "ativo": true
+    },
+    {
+      "id": "m80",
+      "nomeExibicao": "Rosa",
+      "nomeCompleto": "Rosa Maria Leal",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793556963529-foto_32.png",
+      "ativo": true
+    },
+    {
+      "id": "m81",
+      "nomeExibicao": "Roselândia",
+      "nomeCompleto": "Roselândia Maria de Moura Fontes",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793556977250-foto_28.png",
+      "ativo": true
+    },
+    {
+      "id": "m82",
+      "nomeExibicao": "Sandriel",
+      "nomeCompleto": "Sandriel Ferreira de Melo",
+      "comunidade": "Samambaia II",
+      "foto": "cadastro:1793556985298-foto_60.png",
+      "ativo": true
+    },
+    {
+      "id": "m83",
+      "nomeExibicao": "Socorrinha",
+      "nomeCompleto": "Maria do Socorro de Souza Gonzaga Pires",
+      "comunidade": "Cipaúba",
+      "foto": "cadastro:1793556546256-foto_43.png",
+      "ativo": true
+    },
+    {
+      "id": "m84",
+      "nomeExibicao": "Socorro Santana",
+      "nomeCompleto": "Maria do Socorro Santana dos Santos",
+      "comunidade": "Cohab",
+      "foto": "cadastro:1793556579945-foto_52.png",
+      "ativo": true
+    },
+    {
+      "id": "m85",
+      "nomeExibicao": "Tereza",
+      "nomeCompleto": "Tereza Daiane da Silva Vieira",
+      "comunidade": "DNER",
+      "foto": "cadastro:1793557083812-foto_53.png",
+      "ativo": true
+    },
+    {
+      "id": "m86",
+      "nomeExibicao": "Thaís",
+      "nomeCompleto": "Thaís Aparecida Barros",
+      "comunidade": "Cipaúba",
+      "foto": null,
+      "ativo": true
+    },
+    {
+      "id": "m87",
+      "nomeExibicao": "Valdeci",
+      "nomeCompleto": "Valdeci Antônia da Costa Campos",
+      "comunidade": "Samambaia I",
+      "foto": "cadastro:1793563129681-retrato-em-blazer-branco-sobre-fundo-transparente.png",
+      "ativo": true
+    },
+    {
+      "id": "m88",
+      "nomeExibicao": "Valneide",
+      "nomeCompleto": "Valneide Josefa de Oliveira",
+      "comunidade": "Sede da Paróquia",
+      "foto": "cadastro:1793557190062-foto_41.png",
+      "ativo": true
+    },
+    {
+      "id": "m89",
+      "nomeExibicao": "Vandeilton",
+      "nomeCompleto": "Vandeilton Francisco Santos Costa",
+      "comunidade": "Morrinhos",
+      "foto": "cadastro:1793563140810-vandeilton-com-uniforme-mesce.png",
+      "ativo": true
+    },
+    {
+      "id": "m90",
+      "nomeExibicao": "Verônica",
+      "nomeCompleto": "Verônica Maria de Moura Almondes",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793557230815-foto_26.png",
+      "ativo": true
+    },
+    {
+      "id": "m91",
+      "nomeExibicao": "Vitória",
+      "nomeCompleto": "Vitória de Sousa Almondes Veloso",
+      "comunidade": "Bugi dos Almondes",
+      "foto": "cadastro:1793563156922-retrato-feminino-em-blazer-branco.png",
+      "ativo": true
+    },
+    {
+      "id": "m92",
+      "nomeExibicao": "Waléria",
+      "nomeCompleto": "Waléria Maria de Carvalho",
+      "comunidade": "DNER",
+      "foto": "cadastro:1793746170083-retrato-com-cabelo-atrã¡s-do-ombro.png",
+      "ativo": true
+    },
+    {
+      "id": "m93",
+      "nomeExibicao": "Zilda",
+      "nomeCompleto": "Zilda Rodrigues da Silva Teixeira",
+      "comunidade": "Malhada Grande",
+      "foto": "cadastro:1793751775665-cabelos-longos-com-caimento-natural.png",
+      "ativo": true
+    },
+    {
+      "id": "m94",
+      "nomeExibicao": "Zilvanete",
+      "nomeCompleto": "Zilvanete Araújo de Moura",
+      "comunidade": "Valparaíso",
+      "foto": "cadastro:1793564592880-retrato-feminino-em-blazer-institucional.png",
+      "ativo": true
+    },
+    {
+      "id": "fonte-valmir",
+      "nomeCompleto": "Valmir",
+      "nomeExibicao": "Valmir",
+      "comunidade": "Valparaíso",
+      "foto": "cadastro:1793753000534-retrato-masculino-com-uniforme-mesce.png",
+      "ativo": true
+    }
+  ],
+  "celebracoes": [
+    {
+      "id": "c1796042723189",
+      "data": "2026-12-02",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m53",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m69",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796042974737",
+      "data": "2026-12-04",
+      "horario": "19:00",
+      "nome": "Santa Missa - Apostolado da Oração",
+      "ministros": [
+        {
+          "ministroId": "m47",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m4",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796043242278",
+      "data": "2026-12-06",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m52",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m50",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796045200222",
+      "data": "2026-12-06",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m30",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m35",
+          "ordem": 2,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m59",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m5",
+          "ordem": 4,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796045335009",
+      "data": "2026-12-09",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m48",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m31",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796045389939",
+      "data": "2026-12-13",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m43",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m20",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796045559910",
+      "data": "2026-12-13",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m68",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m3",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m44",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m73",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1796046112465",
+      "data": "2026-12-16",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m48",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m74",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796046258772",
+      "data": "2026-12-20",
+      "horario": "08:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m47",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m51",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796046313685",
+      "data": "2026-12-20",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m42",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m36",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m49",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m13",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1796046536481",
+      "data": "2026-12-24",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m76",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m80",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m40",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m41",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1796053508757",
+      "data": "2026-12-25",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m53",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m4",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    },
+    {
+      "id": "c1796053664985",
+      "data": "2026-12-31",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m52",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m50",
+          "ordem": 2,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m30",
+          "ordem": 3,
+          "local": "patio"
+        },
+        {
+          "ministroId": "m88",
+          "ordem": 4,
+          "local": "patio"
+        }
+      ]
+    },
+    {
+      "id": "c1796053893919",
+      "data": "2027-01-01",
+      "horario": "19:00",
+      "nome": "Santa Missa",
+      "ministros": [
+        {
+          "ministroId": "m35",
+          "ordem": 1,
+          "local": "altar"
+        },
+        {
+          "ministroId": "m59",
+          "ordem": 2,
+          "local": "altar"
+        }
+      ]
+    }
+  ],
+  "seedRealizado": true
+}
