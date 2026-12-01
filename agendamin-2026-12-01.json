@@ -887,22 +887,22 @@
       "nome": "Santa Missa",
       "ministros": [
         {
-          "ministroId": "m68",
+          "ministroId": "m42",
           "ordem": 1,
           "local": "altar"
         },
         {
-          "ministroId": "m3",
+          "ministroId": "m36",
           "ordem": 2,
           "local": "altar"
         },
         {
-          "ministroId": "m44",
+          "ministroId": "m49",
           "ordem": 3,
           "local": "patio"
         },
         {
-          "ministroId": "m73",
+          "ministroId": "m13",
           "ordem": 4,
           "local": "patio"
         }
@@ -951,22 +951,22 @@
       "nome": "Santa Missa",
       "ministros": [
         {
-          "ministroId": "m42",
+          "ministroId": "m68",
           "ordem": 1,
           "local": "altar"
         },
         {
-          "ministroId": "m36",
+          "ministroId": "m3",
           "ordem": 2,
           "local": "altar"
         },
         {
-          "ministroId": "m49",
+          "ministroId": "m44",
           "ordem": 3,
           "local": "patio"
         },
         {
-          "ministroId": "m13",
+          "ministroId": "m73",
           "ordem": 4,
           "local": "patio"
         }
